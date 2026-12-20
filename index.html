@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Tenjiku | Latest Edits & Games</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        fancy: ['"Cinzel Decorative"', 'serif'],
+                    },
+                    colors: {
+                        purpleDeep: '#0f0720',
+                        purpleMid: '#1a0b2e',
+                        purpleBright: '#2d1458',
+                        accent: '#a855f7',
+                        accentLight: '#c084fc',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #321423 0%, #642a43 45%, #1a1220 100%);
+            background-attachment: fixed;
+            color: #f3e8ff;
+            min-height: 100vh;
+        }
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: rgba(45, 20, 88, 0.35);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(192, 132, 252, 0.22);
+            box-shadow: 0 8px 32px rgba(15, 7, 32, 0.45);
+        }
+        .glass-card:hover {
+            border-color: rgba(192, 132, 252, 0.42);
+            box-shadow: 0 12px 36px rgba(168, 85, 247, 0.18);
+        }
+        .sakura-header {
+            background: linear-gradient(135deg, rgba(76, 29, 55, 0.88), rgba(38, 23, 55, 0.9) 58%, rgba(16, 54, 60, 0.82));
+            border-color: rgba(251, 207, 232, 0.38);
+            box-shadow: 0 8px 32px rgba(244, 114, 182, 0.18);
+        }
+        .sakura-header:hover {
+            border-color: rgba(251, 207, 232, 0.62);
+            box-shadow: 0 12px 36px rgba(244, 114, 182, 0.28);
+        }
+        .anime-title {
+            display: inline-block;
+            padding: 0.18rem 0.55rem;
+            font-family: "Cinzel Decorative", serif;
+            letter-spacing: 0.035em;
+            line-height: 1.25;
+            background: linear-gradient(135deg, #fff1f2 0%, #fbcfe8 48%, #fda4af 100%);
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            filter: drop-shadow(0 3px 8px rgba(244, 114, 182, 0.55));
+            -webkit-text-stroke: 0.35px rgba(136, 19, 55, 0.55);
+        }
+        /* Glowing Pink Button */
+        .btn-pink-glow {
+            background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+            box-shadow: 0 0 20px rgba(236, 72, 153, 0.45);
+        }
+        .btn-pink-glow:hover {
+            background: linear-gradient(135deg, #f9a8d4 0%, #db2777 100%);
+            box-shadow: 0 0 28px rgba(249, 168, 212, 0.65);
+        }
+        /* Ambient Background Orbs */
+        .orb {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(110px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .anime-aura {
+            position: fixed;
+            top: 12%;
+            right: -5%;
+            width: min(68vw, 680px);
+            opacity: 0.2;
+            filter: drop-shadow(0 0 32px rgba(192, 132, 252, 0.45));
+            pointer-events: none;
+            z-index: 0;
+        }
+        .anime-aura svg {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        @media (max-width: 640px) {
+            .anime-aura {
+                top: 22%;
+                right: -32%;
+                width: 100vw;
+                opacity: 0.12;
+            }
+        }
+        @keyframes card-enter {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .glass-card {
+            animation: card-enter 0.55s ease-out both;
+        }
+        .glass-card:nth-of-type(2) { animation-delay: 0.05s; }
+        .glass-card:nth-of-type(3) { animation-delay: 0.1s; }
+        .glass-card:nth-of-type(4) { animation-delay: 0.15s; }
+        .glass-card:nth-of-type(5) { animation-delay: 0.2s; }
+        .glass-card:nth-of-type(6) { animation-delay: 0.25s; }
+        :focus-visible {
+            outline: 2px solid #c084fc;
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-accent selection:text-white relative overflow-x-hidden">
+
+    <!-- Ambient Cherry Blossom Background -->
+    <div class="orb w-80 h-80 bg-pink-500/25 -top-20 -left-20"></div>
+    <div class="orb w-96 h-96 bg-rose-400/20 bottom-10 -right-24"></div>
+    <div class="orb w-72 h-72 bg-fuchsia-400/15 top-1/2 left-1/2 -translate-x-1/2"></div>
+    <div class="anime-aura" aria-hidden="true">
+        <svg viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="aura-glow">
+                    <stop stop-color="#fbcfe8" stop-opacity=".85"/>
+                    <stop offset=".45" stop-color="#c084fc" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#7e22ce" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="aura-streak" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#f9a8d4"/>
+                    <stop offset="1" stop-color="#a855f7" stop-opacity=".15"/>
+                </linearGradient>
+            </defs>
+            <ellipse cx="310" cy="405" rx="245" ry="320" fill="url(#aura-glow)"/>
+            <path d="M300 63 342 208 419 92 398 246 521 166 446 300 578 284 464 365 584 426 448 438 529 574 407 500 416 662 335 535 276 730 272 531 173 670 215 508 89 583 181 454 29 445 174 374 42 307 196 321 111 189 244 264 235 99 301 222Z"
+                  fill="url(#aura-streak)" fill-opacity=".72"/>
+            <path d="M300 134 335 265 415 184 381 313 490 277 402 365 493 430 376 419 425 546 333 454 299 625 270 451 176 545 222 416 110 429 202 361 126 288 242 314Z"
+                  fill="#321423" fill-opacity=".5"/>
+            <path d="M300 180 350 330 300 480 250 330Z" fill="#fce7f3" fill-opacity=".18"/>
+            <path d="M131 114 218 283M486 104 397 277M62 506 218 437M535 621 397 483"
+                  stroke="#fbcfe8" stroke-opacity=".5" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+    </div>
+    <div aria-hidden="true" class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <span class="absolute top-[12%] left-[8%] text-4xl opacity-20 rotate-12">🌸</span>
+        <span class="absolute top-[28%] right-[12%] text-3xl opacity-15 -rotate-12">🌸</span>
+        <span class="absolute top-[58%] left-[18%] text-3xl opacity-15 rotate-6">🌸</span>
+        <span class="absolute bottom-[12%] right-[22%] text-5xl opacity-20 -rotate-6">🌸</span>
+    </div>
+
+    <!-- Centered Mobile-First Container -->
+    <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
+
+        <!-- 1. HEADER -->
+        <header class="flex flex-col sm:flex-row gap-4 sm:gap-6">
+            <a href="https://youtube.com/@karthikeyaedits.3k" target="_blank" rel="noopener noreferrer"
+               aria-label="Open Anime Tenjiku YouTube channel"
+               class="glass-card sakura-header relative isolate overflow-hidden rounded-3xl p-6 sm:p-8 flex flex-1 flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-accentLight">
+                <span aria-hidden="true" class="pointer-events-none absolute -top-4 right-8 text-5xl opacity-25 rotate-12">🌸</span>
+                <span aria-hidden="true" class="pointer-events-none absolute bottom-0 left-1/2 text-4xl opacity-20 -rotate-12">🌸</span>
+                <span aria-hidden="true" class="pointer-events-none absolute top-1/2 right-1/3 text-2xl opacity-15">🌸</span>
+                <div class="relative z-10 flex flex-col sm:flex-row items-center gap-4">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-rose-400 to-pink-700 flex items-center justify-center shadow-[0_0_24px_rgba(244,114,182,0.45)] shrink-0">
+                        <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                    </div>
+                    <div>
+                        <h1 class="anime-title font-black text-2xl sm:text-3xl">Anime Tenjiku</h1>
+                        <p class="text-pink-100/90 text-sm font-medium mt-1">@karthikeyaedits.3k</p>
+                    </div>
+                </div>
+                <span class="relative z-10 font-fancy font-black text-xl sm:text-2xl tracking-[0.15em] text-pink-50 drop-shadow-[0_0_16px_rgba(251,207,232,0.75)] select-none shrink-0">
+                    SUBSCRIBE
+                </span>
+            </a>
+            <aside aria-label="Current date and time" class="flex items-center justify-center gap-4 text-center shrink-0">
+                <div>
+                    <span class="block text-[10px] uppercase tracking-wider text-pink-200/70 font-semibold">Date</span>
+                    <time id="local-date" class="text-xs font-semibold text-white whitespace-nowrap"></time>
+                </div>
+                <div>
+                    <span class="block text-[10px] uppercase tracking-wider text-pink-200/70 font-semibold">Time</span>
+                    <time id="local-time" class="text-xs font-semibold text-white tabular-nums whitespace-nowrap"></time>
+                </div>
+            </aside>
+        </header>
+
+        <!-- 2. FEATURED SHORTS -->
+        <section aria-labelledby="shorts-heading" class="space-y-5">
+            <h2 id="shorts-heading" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2.5">
+                <i class="fa-solid fa-clapperboard text-accentLight"></i>
+                Featured Shorts
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <a href="https://youtube.com/shorts/a_JqT6o41ls" target="_blank" rel="noopener noreferrer"
+                   aria-label="Watch Solo Leveling Edit"
+                   class="glass-card rounded-2xl overflow-hidden group transition-all">
+                    <div class="relative">
+                        <img src="https://img.youtube.com/vi/a_JqT6o41ls/hqdefault.jpg"
+                             alt="Preview of Solo Leveling Edit" loading="lazy"
+                             class="w-full aspect-video object-cover">
+                        <span class="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition-colors">
+                            <span class="w-12 h-12 rounded-full bg-black/90 group-hover:bg-black text-white flex items-center justify-center shadow-[0_0_24px_rgba(0,0,0,0.7)] transition-all">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </span>
+                        </span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-3">
+                        <span class="font-semibold text-sm text-white">Solo Leveling Edit</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-accentLight"></i>
+                    </div>
+                </a>
+                <a href="https://youtube.com/shorts/5hK2HgTJP2w" target="_blank" rel="noopener noreferrer"
+                   aria-label="Watch Dr. Doom Edit"
+                   class="glass-card rounded-2xl overflow-hidden group transition-all">
+                    <div class="relative">
+                        <img src="https://img.youtube.com/vi/5hK2HgTJP2w/hqdefault.jpg"
+                             alt="Preview of Dr. Doom Edit" loading="lazy"
+                             class="w-full aspect-video object-cover">
+                        <span class="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition-colors">
+                            <span class="w-12 h-12 rounded-full bg-black/90 group-hover:bg-black text-white flex items-center justify-center shadow-[0_0_24px_rgba(0,0,0,0.7)] transition-all">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </span>
+                        </span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-3">
+                        <span class="font-semibold text-sm text-white">Dr. Doom Edit</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-accentLight"></i>
+                    </div>
+                </a>
+                <a href="https://youtube.com/shorts/fYjL2LQcA0Q" target="_blank" rel="noopener noreferrer"
+                   aria-label="Watch Pokemon Edit"
+                   class="glass-card rounded-2xl overflow-hidden group transition-all">
+                    <div class="relative">
+                        <img src="https://img.youtube.com/vi/fYjL2LQcA0Q/hqdefault.jpg"
+                             alt="Preview of Pokemon Edit" loading="lazy"
+                             class="w-full aspect-video object-cover">
+                        <span class="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition-colors">
+                            <span class="w-12 h-12 rounded-full bg-black/90 group-hover:bg-black text-white flex items-center justify-center shadow-[0_0_24px_rgba(0,0,0,0.7)] transition-all">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </span>
+                        </span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-3">
+                        <span class="font-semibold text-sm text-white">Pokemon Edit</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-accentLight"></i>
+                    </div>
+                </a>
+                <a href="https://youtube.com/shorts/zwH5rhKLGKI" target="_blank" rel="noopener noreferrer"
+                   aria-label="Watch IWEYP Edit"
+                   class="glass-card rounded-2xl overflow-hidden group transition-all">
+                    <div class="relative">
+                        <img src="https://img.youtube.com/vi/zwH5rhKLGKI/hqdefault.jpg"
+                             alt="Preview of IWEYP Edit" loading="lazy"
+                             class="w-full aspect-video object-cover">
+                        <span class="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition-colors">
+                            <span class="w-12 h-12 rounded-full bg-black/90 group-hover:bg-black text-white flex items-center justify-center shadow-[0_0_24px_rgba(0,0,0,0.7)] transition-all">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </span>
+                        </span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-3">
+                        <span class="font-semibold text-sm text-white">IWEYP Edit</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-accentLight"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. UK HIGHWAY: LOVE DRIFT MINI-GAME -->
+        <section aria-labelledby="game-heading" class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                    <h2 id="game-heading" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2.5">
+                        <i class="fa-solid fa-car-side text-accentLight"></i>
+                        UK Highway: Love Drift
+                    </h2>
+                    <p class="text-purple-200/80 text-sm mt-1">Dodge rival cars & grab glowing Nitro Orbs (+1)! Use Arrow / A-D keys or tap left/right. Click the game screen to pause or resume.</p>
+                </div>
+                <div class="flex items-center gap-3 self-start sm:self-center">
+                    <div class="bg-purpleDeep/70 border border-purple-500/30 rounded-xl px-3.5 py-2 text-center min-w-[74px]">
+                        <div class="text-[10px] uppercase tracking-wider text-purple-300/80 font-semibold">Score</div>
+                        <div id="game-score" class="font-display font-bold text-lg text-white leading-tight">0</div>
+                    </div>
+                    <div class="bg-purpleDeep/70 border border-purple-500/30 rounded-xl px-3.5 py-2 text-center min-w-[74px]">
+                        <div class="text-[10px] uppercase tracking-wider text-amber-300/90 font-semibold">Best</div>
+                        <div id="game-best" class="font-display font-bold text-lg text-amber-300 leading-tight">0</div>
+                    </div>
+                    <div class="bg-purpleDeep/70 border border-cyan-400/30 rounded-xl px-3.5 py-2 text-center min-w-[74px]">
+                        <div class="text-[10px] uppercase tracking-wider text-cyan-300/90 font-semibold">Speed</div>
+                        <div id="game-speed" class="font-display font-bold text-lg text-cyan-300 leading-tight">Slow</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Responsive Canvas Container -->
+            <div id="game-container" class="relative w-full max-w-sm mx-auto rounded-2xl overflow-hidden border border-purple-400/35 bg-[#0b0417] shadow-[0_0_30px_rgba(168,85,247,0.2)]">
+                <canvas id="highway-canvas" class="block w-full h-[380px] touch-none select-none"></canvas>
+
+                <!-- Start / Game Over Overlay -->
+                <div id="game-overlay" class="absolute inset-0 bg-[#0b0417]/80 backdrop-blur-sm flex flex-col items-center justify-center p-6 text-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-600/30 border border-purple-400/40 flex items-center justify-center">
+                        <i id="overlay-icon" class="fa-solid fa-bolt text-2xl text-accentLight"></i>
+                    </div>
+                    <div>
+                        <h3 id="overlay-title" class="font-display font-bold text-2xl text-white">Ready to Drift?</h3>
+                        <p id="game-over-subtitle" class="hidden text-sm font-semibold tracking-wide text-rose-200 mt-1">You Lost Her 💔</p>
+                        <p id="overlay-desc" class="text-purple-200/80 text-sm mt-1">Survive the neon highway and beat your best score.</p>
+                    </div>
+                    <button id="game-start-btn" type="button" class="btn-pink-glow px-7 py-3 rounded-xl text-white font-semibold text-sm transition-all hover:scale-105 active:scale-95">
+                        Start Race
+                    </button>
+                </div>
+                <div id="game-paused-overlay" class="hidden absolute inset-0 z-10 items-center justify-center bg-[#0b0417]/50 backdrop-blur-[2px] pointer-events-none">
+                    <span class="font-display font-bold text-2xl text-white">Game Paused</span>
+                </div>
+            </div>
+
+            <!-- Mobile / Touch Steering Buttons -->
+            <div class="flex items-center justify-center gap-4 max-w-sm mx-auto">
+                <button id="steer-left-btn" type="button" aria-label="Steer Left"
+                        class="flex-1 py-3.5 rounded-xl bg-pink-500/20 hover:bg-pink-500/35 active:bg-pink-500/50 border border-pink-400/30 text-white font-semibold text-sm flex items-center justify-center gap-2 transition select-none">
+                    <i class="fa-solid fa-chevron-left"></i> Left
+                </button>
+                <button id="steer-right-btn" type="button" aria-label="Steer Right"
+                        class="flex-1 py-3.5 rounded-xl bg-pink-500/20 hover:bg-pink-500/35 active:bg-pink-500/50 border border-pink-400/30 text-white font-semibold text-sm flex items-center justify-center gap-2 transition select-none">
+                    Right <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="max-w-sm mx-auto">
+                <button id="game-pause-btn" type="button" aria-pressed="false" disabled
+                        class="w-full py-3 rounded-xl bg-purple-500/20 hover:bg-purple-500/35 border border-purple-400/30 text-white font-semibold text-sm flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:cursor-not-allowed">
+                    <i id="game-pause-icon" class="fa-solid fa-pause"></i>
+                    <span id="game-pause-label">Pause Game</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 4. EDIT REQUESTS LEADERBOARD -->
+        <section aria-labelledby="leaderboard-heading" class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+            <div>
+                <h2 id="leaderboard-heading" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2.5">
+                    <i class="fa-solid fa-trophy text-amber-400"></i>
+                    Edit Requests Leaderboard
+                </h2>
+                <p class="text-purple-200/80 text-sm mt-1">Upvote your favorite songs or anime moments—or suggest your own!</p>
+            </div>
+
+            <!-- Add New Request Form -->
+            <form id="request-form" class="flex flex-col sm:flex-row gap-3">
+                <input id="request-input" type="text" maxlength="80" required placeholder="e.g., Itachi Uchiha x Metamorphosis..."
+                       class="flex-1 px-4 py-3 rounded-xl bg-purpleDeep/70 border border-purple-500/30 text-white placeholder-purple-400/50 text-sm focus:outline-none focus:border-accentLight focus:ring-2 focus:ring-accent/30 transition">
+                <button type="submit" class="btn-pink-glow px-5 py-3 rounded-xl text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shrink-0">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Request
+                </button>
+            </form>
+
+            <!-- Ranked Requests List -->
+            <div id="leaderboard-list" class="space-y-3"></div>
+        </section>
+
+        <!-- 5. JOIN THE FAMILY -->
+        <section aria-labelledby="join-family-heading" class="glass-card rounded-3xl p-6 sm:p-8 text-center space-y-4">
+            <h2 id="join-family-heading" class="font-display font-bold text-xl sm:text-2xl text-white">
+                Join the Family
+            </h2>
+            <a href="https://youtube.com/@karthikeyaedits.3k" target="_blank" rel="noopener noreferrer"
+               class="inline-block px-7 py-3 rounded-xl bg-white font-bold text-sm tracking-wider text-black shadow-lg transition-all hover:scale-110 active:scale-100">
+                JOIN 💕💕
+            </a>
+        </section>
+
+        <!-- 7. SUBSCRIBER COMMENTS -->
+        <section aria-labelledby="subscriber-comments-heading" class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+            <div>
+                <h2 id="subscriber-comments-heading" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2.5">
+                    <i class="fa-solid fa-comments text-accentLight"></i>
+                    Subscriber Comments
+                </h2>
+                <p class="text-purple-200/80 text-sm mt-1">Leave a comment for Anime Tenjiku.</p>
+            </div>
+
+            <form id="subscriber-comment-form" class="space-y-4">
+                <input id="subscriber-comment-name" type="text" maxlength="40" placeholder="Your name (optional)"
+                       class="w-full px-4 py-3 rounded-xl bg-purpleDeep/70 border border-purple-500/30 text-white placeholder-purple-400/50 text-sm focus:outline-none focus:border-accentLight focus:ring-2 focus:ring-accent/30 transition">
+                <textarea id="subscriber-comment-message" rows="3" maxlength="300" required placeholder="Write your comment..."
+                          class="w-full px-4 py-3 rounded-xl bg-purpleDeep/70 border border-purple-500/30 text-white placeholder-purple-400/50 text-sm focus:outline-none focus:border-accentLight focus:ring-2 focus:ring-accent/30 transition resize-none"></textarea>
+                <button type="submit" class="btn-pink-glow w-full py-3.5 rounded-xl text-white font-semibold text-sm sm:text-base transition-all">
+                    <i class="fa-solid fa-paper-plane mr-2"></i>
+                    Post Comment
+                </button>
+            </form>
+
+            <div class="pt-4 border-t border-purple-500/20">
+                <p class="text-xs font-semibold uppercase tracking-wider text-purple-300 mb-3">Recent Comments</p>
+                <div id="subscriber-comment-list" class="space-y-3" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- 8. USER FEEDBACK -->
+        <section aria-labelledby="feedback-heading" class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+            <div>
+                <h2 id="feedback-heading" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2.5">
+                    <i class="fa-solid fa-star text-amber-400"></i>
+                    Feedback
+                </h2>
+                <p class="text-purple-200/80 text-sm mt-1">Rate the channel and tell us how we can improve.</p>
+            </div>
+
+            <form id="feedback-form" class="space-y-4">
+                <div>
+                    <span class="block text-xs font-semibold uppercase tracking-wider text-purple-300 mb-2">Your Rating</span>
+                    <div class="flex items-center gap-3">
+                        <div id="rating-buttons" class="flex gap-2" role="radiogroup" aria-label="Rating from 1 to 5 hearts">
+                            <button type="button" data-rating="1" class="rating-star w-11 h-11 rounded-xl border border-rose-400/30 bg-rose-400/10 text-rose-300 text-lg transition hover:bg-rose-400/25" aria-label="1 heart">❤️</button>
+                            <button type="button" data-rating="2" class="rating-star w-11 h-11 rounded-xl border border-rose-400/30 bg-rose-400/10 text-rose-300 text-lg transition hover:bg-rose-400/25" aria-label="2 hearts">❤️</button>
+                            <button type="button" data-rating="3" class="rating-star w-11 h-11 rounded-xl border border-rose-400/30 bg-rose-400/10 text-rose-300 text-lg transition hover:bg-rose-400/25" aria-label="3 hearts">❤️</button>
+                            <button type="button" data-rating="4" class="rating-star w-11 h-11 rounded-xl border border-rose-400/30 bg-rose-400/10 text-rose-300 text-lg transition hover:bg-rose-400/25" aria-label="4 hearts">❤️</button>
+                            <button type="button" data-rating="5" class="rating-star w-11 h-11 rounded-xl border border-rose-400/30 bg-rose-400/10 text-rose-300 text-lg transition hover:bg-rose-400/25" aria-label="5 hearts">❤️</button>
+                        </div>
+                        <span id="rating-message" class="text-sm text-rose-300" aria-live="polite"></span>
+                    </div>
+                </div>
+                <input id="feedback-name" type="text" maxlength="40" placeholder="Your name (optional)"
+                       class="w-full px-4 py-3 rounded-xl bg-purpleDeep/70 border border-purple-500/30 text-white placeholder-purple-400/50 text-sm focus:outline-none focus:border-accentLight focus:ring-2 focus:ring-accent/30 transition">
+                <textarea id="feedback-comment" rows="3" maxlength="300" required placeholder="Tell us what you liked or what we should improve..."
+                          class="w-full px-4 py-3 rounded-xl bg-purpleDeep/70 border border-purple-500/30 text-white placeholder-purple-400/50 text-sm focus:outline-none focus:border-accentLight focus:ring-2 focus:ring-accent/30 transition resize-none"></textarea>
+                <button type="submit" class="btn-pink-glow w-full py-3.5 rounded-xl text-white font-semibold text-sm sm:text-base transition-all">
+                    <i class="fa-solid fa-paper-plane mr-2"></i>
+                    Submit Feedback
+                </button>
+            </form>
+
+            <div class="pt-4 border-t border-purple-500/20">
+                <p id="feedback-summary" class="text-sm text-purple-200/80 mb-3">No ratings yet.</p>
+                <div id="feedback-list" class="space-y-3"></div>
+            </div>
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="text-center text-xs text-purple-300/60 pb-8 space-y-4">
+            <div class="flex items-center justify-center gap-5 text-base">
+                <a href="https://youtube.com/@karthikeyaedits.3k" target="_blank" rel="noopener noreferrer"
+                   aria-label="Visit YouTube" class="text-purple-200/70 hover:text-white transition">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+            © 2026 Anime Tenjiku (@karthikeyaedits.3k)
+        </footer>
+    </div>
+
+    <button id="back-to-top" type="button" aria-label="Back to top"
+            class="hidden fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-purple-950/90 border border-purple-400/40 text-white shadow-[0_8px_24px_rgba(15,7,32,0.45)] hover:bg-purple-800 transition">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Confirmation Toast -->
+    <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl bg-purple-950/95 border border-purple-400/50 text-white text-sm font-medium shadow-[0_0_25px_rgba(168,85,247,0.45)] flex items-center gap-2.5 whitespace-nowrap">
+        <i class="fa-solid fa-circle-check text-accentLight"></i>
+        <span id="toast-text">Done!</span>
+    </div>
+
+    <script>
+        /* =========================================================
+           SHARED TOAST HELPER
+           ========================================================= */
+        let toastTimer;
+        function showToast(text) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = text;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        function escapeHTML(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        /* =========================================================
+           2. EDIT REQUESTS LEADERBOARD (localStorage)
+           ========================================================= */
+        const REQ_KEY = 'anime_tenjiku_requests';
+        const REQ_VOTED_KEY = 'anime_tenjiku_request_upvotes';
+        const defaultRequests = [
+            { id: 'r1', text: 'Goku vs Jiren — Ultra Instinct Theme', votes: 18 },
+            { id: 'r2', text: 'Levi Ackerman — Phonk Sync Edit', votes: 14 },
+            { id: 'r3', text: 'Madara Uchiha — "Wake up to reality"', votes: 11 }
+        ];
+
+        function getRequests() {
+            try {
+                return JSON.parse(localStorage.getItem(REQ_KEY)) || defaultRequests;
+            } catch {
+                return defaultRequests;
+            }
+        }
+
+        function getUpvotedIds() {
+            try {
+                return JSON.parse(localStorage.getItem(REQ_VOTED_KEY)) || [];
+            } catch {
+                return [];
+            }
+        }
+
+        function renderLeaderboard() {
+            const list = getRequests().sort((a, b) => b.votes - a.votes);
+            const upvoted = getUpvotedIds();
+            const container = document.getElementById('leaderboard-list');
+
+            container.innerHTML = list.map((item, idx) => {
+                const isUpvoted = upvoted.includes(item.id);
+                return `
+                    <div class="flex items-center justify-between gap-3 rounded-xl bg-purpleDeep/60 border border-purple-500/25 p-3.5 hover:border-purple-400/50 transition">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <span class="w-7 h-7 rounded-lg bg-purple-900/70 border border-purple-500/30 text-xs font-bold text-amber-300 flex items-center justify-center shrink-0">
+                                #${idx + 1}
+                            </span>
+                            <span class="text-sm text-purple-100 font-medium truncate">${escapeHTML(item.text)}</span>
+                        </div>
+                        <button type="button" data-req-id="${item.id}"
+                                class="px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 shrink-0 transition border ${isUpvoted ? 'bg-pink-600 text-white border-pink-300 shadow-[0_0_12px_rgba(236,72,153,0.5)]' : 'bg-pink-500/20 text-pink-100 border-pink-400/30 hover:bg-pink-500/35'}">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            <span>${item.votes}</span>
+                        </button>
+                    </div>
+                `;
+            }).join('');
+
+            container.querySelectorAll('button[data-req-id]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const id = btn.getAttribute('data-req-id');
+                    let voted = getUpvotedIds();
+                    const reqs = getRequests();
+                    const target = reqs.find(r => r.id === id);
+                    if (!target) return;
+
+                    if (voted.includes(id)) {
+                        voted = voted.filter(v => v !== id);
+                        target.votes = Math.max(0, target.votes - 1);
+                    } else {
+                        voted.push(id);
+                        target.votes += 1;
+                    }
+                    localStorage.setItem(REQ_KEY, JSON.stringify(reqs));
+                    localStorage.setItem(REQ_VOTED_KEY, JSON.stringify(voted));
+                    renderLeaderboard();
+                });
+            });
+        }
+
+        document.getElementById('request-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const input = document.getElementById('request-input');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const reqs = getRequests();
+            const newId = 'r_' + Date.now();
+            reqs.push({ id: newId, text, votes: 1 });
+            const voted = getUpvotedIds();
+            voted.push(newId);
+
+            localStorage.setItem(REQ_KEY, JSON.stringify(reqs));
+            localStorage.setItem(REQ_VOTED_KEY, JSON.stringify(voted));
+            input.value = '';
+            renderLeaderboard();
+            showToast('Request added to leaderboard!');
+        });
+
+        /* =========================================================
+           3. UK HIGHWAY: LOVE DRIFT MINI-GAME
+           ========================================================= */
+        const BEST_SCORE_KEY = 'anime_tenjiku_drift_best';
+        const canvas = document.getElementById('highway-canvas');
+        const ctx = canvas.getContext('2d');
+        const overlay = document.getElementById('game-overlay');
+        const overlayTitle = document.getElementById('overlay-title');
+        const lossSubtitle = document.getElementById('game-over-subtitle');
+        const overlayDesc = document.getElementById('overlay-desc');
+        const overlayIcon = document.getElementById('overlay-icon');
+        const startBtn = document.getElementById('game-start-btn');
+        const pauseBtn = document.getElementById('game-pause-btn');
+        const pauseIcon = document.getElementById('game-pause-icon');
+        const pauseLabel = document.getElementById('game-pause-label');
+        const pausedOverlay = document.getElementById('game-paused-overlay');
+        const scoreEl = document.getElementById('game-score');
+        const bestEl = document.getElementById('game-best');
+        const speedEl = document.getElementById('game-speed');
+
+        let bestScore = parseInt(localStorage.getItem(BEST_SCORE_KEY) || '0', 10);
+        bestEl.textContent = bestScore;
+
+        const LANE_COUNT = 3;
+        let gameState = {
+            running: false,
+            paused: false,
+            lane: 1,
+            score: 0,
+            speed: 3.2,
+            targetSpeed: 3.2,
+            roadOffset: 0,
+            spawnTimer: 0,
+            obstacles: [],
+            orbs: [],
+            rafId: null
+        };
+
+        function resizeCanvas() {
+            const rect = canvas.getBoundingClientRect();
+            canvas.width = Math.max(1, Math.floor(rect.width));
+            canvas.height = 380;
+            if (!gameState.running || gameState.paused) drawFrame();
+        }
+
+        function getLaneX(lane) {
+            const laneW = canvas.width / LANE_COUNT;
+            return lane * laneW + laneW / 2;
+        }
+
+        function steer(dir) {
+            if (!gameState.running || gameState.paused) return;
+            gameState.lane = Math.max(0, Math.min(LANE_COUNT - 1, gameState.lane + dir));
+        }
+
+        function resetGame() {
+            gameState.running = true;
+            gameState.paused = false;
+            gameState.lane = 1;
+            gameState.score = 0;
+            gameState.speed = 3.2;
+            gameState.targetSpeed = 3.2;
+            gameState.spawnTimer = 0;
+            gameState.obstacles = [];
+            gameState.orbs = [];
+            scoreEl.textContent = '0';
+            speedEl.textContent = 'Slow';
+            overlay.classList.add('hidden');
+            lossSubtitle.classList.add('hidden');
+            pausedOverlay.classList.add('hidden');
+            pausedOverlay.classList.remove('flex');
+            pauseBtn.disabled = false;
+            pauseBtn.setAttribute('aria-pressed', 'false');
+            pauseIcon.className = 'fa-solid fa-pause';
+            pauseLabel.textContent = 'Pause Game';
+            if (gameState.rafId) cancelAnimationFrame(gameState.rafId);
+            gameLoop();
+        }
+
+        function endGame() {
+            gameState.running = false;
+            gameState.paused = false;
+            pauseBtn.disabled = true;
+            pauseBtn.setAttribute('aria-pressed', 'false');
+            pausedOverlay.classList.add('hidden');
+            pausedOverlay.classList.remove('flex');
+            if (gameState.score > bestScore) {
+                bestScore = gameState.score;
+                localStorage.setItem(BEST_SCORE_KEY, String(bestScore));
+                bestEl.textContent = bestScore;
+            }
+            overlayIcon.className = 'fa-solid fa-car-burst text-2xl text-rose-400';
+            overlayTitle.textContent = 'Love Failure';
+            lossSubtitle.classList.remove('hidden');
+            overlayDesc.textContent = `Score: ${gameState.score} • Best: ${bestScore}`;
+            startBtn.textContent = 'Race Again';
+            overlay.classList.remove('hidden');
+        }
+
+        function spawnEntities() {
+            const lane = Math.floor(Math.random() * LANE_COUNT);
+            gameState.obstacles.push({
+                lane,
+                y: -60,
+                w: 40,
+                h: 64,
+                color: Math.random() > 0.5 ? '#f43f5e' : '#f59e0b'
+            });
+
+            // 45% chance to spawn a glowing Nitro Orb in a different lane
+            if (Math.random() < 0.45) {
+                let orbLane = Math.floor(Math.random() * LANE_COUNT);
+                if (orbLane === lane) orbLane = (orbLane + 1) % LANE_COUNT;
+                gameState.orbs.push({ lane: orbLane, y: -60, r: 13 });
+            }
+        }
+
+        function gainPoints(points) {
+            gameState.score += points;
+            gameState.targetSpeed = Math.min(12, 3.2 + Math.max(0, gameState.score - 10) * 0.35);
+            scoreEl.textContent = gameState.score;
+
+            if (gameState.score <= 10) speedEl.textContent = 'Slow';
+            else if (gameState.targetSpeed < 5.5) speedEl.textContent = 'Slow';
+            else if (gameState.targetSpeed < 8) speedEl.textContent = 'Fast';
+            else if (gameState.targetSpeed < 10.5) speedEl.textContent = 'Very Fast';
+            else speedEl.textContent = 'Maximum';
+        }
+
+        function updateGame() {
+            gameState.speed += (gameState.targetSpeed - gameState.speed) * 0.08;
+            gameState.roadOffset = (gameState.roadOffset + gameState.speed) % 44;
+
+            gameState.spawnTimer += gameState.speed;
+            if (gameState.spawnTimer >= 300) {
+                gameState.spawnTimer = 0;
+                spawnEntities();
+            }
+
+            const playerX = getLaneX(gameState.lane);
+            const playerY = canvas.height - 76;
+
+            // Update obstacles
+            for (let i = gameState.obstacles.length - 1; i >= 0; i--) {
+                const ob = gameState.obstacles[i];
+                ob.y += gameState.speed;
+                const obX = getLaneX(ob.lane);
+
+                // Collision check
+                if (Math.abs(obX - playerX) < 30 && Math.abs(ob.y - playerY) < 52) {
+                    endGame();
+                    return;
+                }
+                if (ob.y > canvas.height + 60) {
+                    gameState.obstacles.splice(i, 1);
+                }
+            }
+
+            // Update Nitro Orbs
+            for (let i = gameState.orbs.length - 1; i >= 0; i--) {
+                const orb = gameState.orbs[i];
+                orb.y += gameState.speed;
+                const orbX = getLaneX(orb.lane);
+
+                if (Math.abs(orbX - playerX) < 30 && Math.abs(orb.y - playerY) < 40) {
+                    gainPoints(1);
+                    gameState.orbs.splice(i, 1);
+                    continue;
+                }
+                if (orb.y > canvas.height + 40) {
+                    gameState.orbs.splice(i, 1);
+                }
+            }
+        }
+
+        function drawFrame() {
+            const w = canvas.width;
+            const h = canvas.height;
+            const laneW = w / LANE_COUNT;
+
+            // Highway background
+            ctx.fillStyle = '#0b0417';
+            ctx.fillRect(0, 0, w, h);
+
+            // Lane dividers
+            ctx.strokeStyle = 'rgba(192, 132, 252, 0.35)';
+            ctx.lineWidth = 3;
+            ctx.setLineDash([22, 22]);
+            ctx.lineDashOffset = -gameState.roadOffset;
+            for (let i = 1; i < LANE_COUNT; i++) {
+                ctx.beginPath();
+                ctx.moveTo(i * laneW, 0);
+                ctx.lineTo(i * laneW, h);
+                ctx.stroke();
+            }
+            ctx.setLineDash([]);
+
+            // Nitro Orbs
+            gameState.orbs.forEach(orb => {
+                const x = getLaneX(orb.lane);
+                ctx.save();
+                ctx.shadowColor = '#22d3ee';
+                ctx.shadowBlur = 16;
+                ctx.fillStyle = '#22d3ee';
+                ctx.beginPath();
+                ctx.arc(x, orb.y, orb.r, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = '#ecfeff';
+                ctx.beginPath();
+                ctx.arc(x - 3, orb.y - 3, 4, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            });
+
+            // Rival cars
+            gameState.obstacles.forEach(ob => {
+                const x = getLaneX(ob.lane);
+                ctx.save();
+                ctx.shadowColor = ob.color;
+                ctx.shadowBlur = 12;
+                ctx.fillStyle = ob.color;
+                ctx.beginPath();
+                ctx.roundRect(x - 20, ob.y - 32, 40, 64, 10);
+                ctx.fill();
+                ctx.fillStyle = 'rgba(15, 7, 32, 0.75)';
+                ctx.fillRect(x - 14, ob.y - 16, 28, 16);
+                ctx.restore();
+            });
+
+            // Player car (Tenjiku Neon Purple)
+            const px = getLaneX(gameState.lane);
+            const py = h - 76;
+            ctx.save();
+            ctx.shadowColor = '#c084fc';
+            ctx.shadowBlur = 18;
+            ctx.fillStyle = '#a855f7';
+            ctx.beginPath();
+            ctx.roundRect(px - 20, py - 32, 40, 64, 10);
+            ctx.fill();
+            ctx.fillStyle = '#f3e8ff';
+            ctx.fillRect(px - 14, py - 18, 28, 16);
+            ctx.fillStyle = '#fde047';
+            ctx.fillRect(px - 15, py - 32, 8, 4);
+            ctx.fillRect(px + 7, py - 32, 8, 4);
+            ctx.restore();
+        }
+
+        function gameLoop() {
+            if (!gameState.running || gameState.paused) return;
+            updateGame();
+            if (gameState.running && !gameState.paused) {
+                drawFrame();
+                gameState.rafId = requestAnimationFrame(gameLoop);
+            }
+        }
+
+        function togglePause() {
+            if (!gameState.running) return;
+            gameState.paused = !gameState.paused;
+            const paused = gameState.paused;
+            pauseBtn.setAttribute('aria-pressed', String(paused));
+            pauseIcon.className = paused ? 'fa-solid fa-play' : 'fa-solid fa-pause';
+            pauseLabel.textContent = paused ? 'Resume Game' : 'Pause Game';
+            pausedOverlay.classList.toggle('hidden', !paused);
+            pausedOverlay.classList.toggle('flex', paused);
+
+            if (paused) {
+                cancelAnimationFrame(gameState.rafId);
+            } else {
+                gameLoop();
+            }
+        }
+
+        startBtn.addEventListener('click', resetGame);
+        pauseBtn.addEventListener('click', togglePause);
+        document.getElementById('steer-left-btn').addEventListener('click', () => steer(-1));
+        document.getElementById('steer-right-btn').addEventListener('click', () => steer(1));
+
+        canvas.addEventListener('pointerdown', (e) => {
+            if (e.pointerType === 'mouse') {
+                togglePause();
+                return;
+            }
+            if (!gameState.running || gameState.paused) return;
+            const rect = canvas.getBoundingClientRect();
+            const pointerX = e.clientX - rect.left;
+            steer(pointerX < rect.width / 2 ? -1 : 1);
+        });
+        window.addEventListener('keydown', (e) => {
+            if (!gameState.running || gameState.paused) return;
+            if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'a') steer(-1);
+            if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'd') steer(1);
+        });
+
+        window.addEventListener('resize', resizeCanvas);
+
+        /* =========================================================
+           5. USER FEEDBACK (localStorage)
+           ========================================================= */
+        const FEEDBACK_KEY = 'anime_tenjiku_feedback';
+        let selectedRating = 0;
+
+        function getFeedback() {
+            try {
+                return JSON.parse(localStorage.getItem(FEEDBACK_KEY)) || [];
+            } catch {
+                return [];
+            }
+        }
+
+        function renderFeedback() {
+            const feedback = getFeedback();
+            const summary = document.getElementById('feedback-summary');
+            const list = document.getElementById('feedback-list');
+
+            if (feedback.length === 0) {
+                summary.textContent = 'No ratings yet.';
+                list.innerHTML = '';
+            } else {
+                const average = feedback.reduce((total, item) => total + item.rating, 0) / feedback.length;
+                summary.textContent = `${average.toFixed(1)} out of 5 - ${feedback.length} rating${feedback.length === 1 ? '' : 's'}`;
+                list.innerHTML = feedback.slice(0, 10).map(item => `
+                    <div class="rounded-xl bg-purpleDeep/60 border border-purple-500/20 p-3.5">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="font-semibold text-sm text-accentLight">${escapeHTML(item.name)}</span>
+                            <span class="text-rose-300 text-sm" aria-label="${item.rating} out of 5 hearts">${'❤️'.repeat(item.rating)}${'🤍'.repeat(5 - item.rating)}</span>
+                        </div>
+                        <p class="text-sm text-purple-100/90 mt-1.5 whitespace-pre-wrap">${escapeHTML(item.comment)}</p>
+                    </div>
+                `).join('');
+            }
+        }
+
+        document.querySelectorAll('.rating-star').forEach(button => {
+            button.addEventListener('click', () => {
+                selectedRating = Number(button.dataset.rating);
+                const ratingMessage = document.getElementById('rating-message');
+                if (selectedRating <= 3) {
+                    ratingMessage.textContent = 'we feel sad about it 🥹';
+                } else {
+                    ratingMessage.textContent = 'thankyou very much 🫣';
+                }
+                document.querySelectorAll('.rating-star').forEach(star => {
+                    const active = Number(star.dataset.rating) <= selectedRating;
+                    star.classList.toggle('bg-rose-400/40', active);
+                    star.classList.toggle('border-rose-300', active);
+                    star.setAttribute('aria-checked', String(Number(star.dataset.rating) === selectedRating));
+                });
+            });
+        });
+
+        document.getElementById('feedback-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const commentInput = document.getElementById('feedback-comment');
+            const nameInput = document.getElementById('feedback-name');
+            const comment = commentInput.value.trim();
+            if (selectedRating === 0) {
+                showToast('Please select a rating.');
+                return;
+            }
+            if (!comment) return;
+
+            const feedback = getFeedback();
+            feedback.unshift({
+                id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
+                name: nameInput.value.trim() || 'Anonymous Subscriber',
+                rating: selectedRating,
+                comment,
+                time: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
+            });
+            localStorage.setItem(FEEDBACK_KEY, JSON.stringify(feedback.slice(0, 50)));
+            e.target.reset();
+            selectedRating = 0;
+            document.querySelectorAll('.rating-star').forEach(star => {
+                star.classList.remove('bg-rose-400/40', 'border-rose-300');
+                star.setAttribute('aria-checked', 'false');
+            });
+            document.getElementById('rating-message').textContent = '';
+            renderFeedback();
+            showToast('Thanks for your feedback!');
+        });
+
+        const SUBSCRIBER_COMMENTS_KEY = 'anime_tenjiku_subscriber_comments';
+
+        function getSubscriberComments() {
+            try {
+                return JSON.parse(localStorage.getItem(SUBSCRIBER_COMMENTS_KEY)) || [];
+            } catch {
+                return [];
+            }
+        }
+
+        function getCommentBotReply(message) {
+            const text = message.toLowerCase();
+
+            if (/\b(hi|hello|hey)\b/.test(text)) {
+                return 'Hello, subscriber! Thanks for stopping by Anime Tenjiku.';
+            }
+            if (/thank/.test(text)) {
+                return 'You are very welcome! Thanks for supporting the channel.';
+            }
+            if (/edit|video|short|anime/.test(text)) {
+                return 'Thanks for the suggestion! Your idea has been saved for the Anime Tenjiku community.';
+            }
+            if (/game|race|car|score/.test(text)) {
+                return 'Nice! Try beating your best score in the Neon Highway game.';
+            }
+            if (/[?!]$/.test(text.trim())) {
+                return 'Thanks for the question! The Anime Tenjiku team will look at this comment.';
+            }
+            return 'Thanks for sharing your comment! We appreciate your support.';
+        }
+
+        function renderSubscriberComments() {
+            const comments = getSubscriberComments();
+            const list = document.getElementById('subscriber-comment-list');
+
+            if (comments.length === 0) {
+                list.innerHTML = '<p class="text-sm text-purple-300/60 italic">No comments yet. Be the first to comment!</p>';
+                return;
+            }
+
+            list.innerHTML = comments.slice(0, 20).map(item => `
+                <div class="rounded-xl bg-purpleDeep/60 border border-purple-500/20 p-3.5">
+                    <div class="flex items-center justify-between gap-3">
+                        <span class="font-semibold text-sm text-accentLight">${escapeHTML(item.name)}</span>
+                        <time class="text-[11px] text-purple-300/60">${escapeHTML(item.time)}</time>
+                    </div>
+                    <p class="text-sm text-purple-100/90 mt-1.5 whitespace-pre-wrap">${escapeHTML(item.message)}</p>
+                    <div class="mt-3 ml-3 border-l-2 border-cyan-400/50 pl-3">
+                        <p class="text-[11px] font-semibold uppercase tracking-wider text-cyan-300/80 mb-1">
+                            <i class="fa-solid fa-robot mr-1"></i>SK
+                        </p>
+                        <p class="text-sm text-cyan-50/90 whitespace-pre-wrap">${escapeHTML(item.botReply || getCommentBotReply(item.message))}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.getElementById('subscriber-comment-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nameInput = document.getElementById('subscriber-comment-name');
+            const messageInput = document.getElementById('subscriber-comment-message');
+            const message = messageInput.value.trim();
+            if (!message) return;
+
+            const comments = getSubscriberComments();
+            comments.unshift({
+                id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
+                name: nameInput.value.trim() || 'Anonymous Subscriber',
+                message,
+                botReply: getCommentBotReply(message),
+                time: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
+            });
+            localStorage.setItem(SUBSCRIBER_COMMENTS_KEY, JSON.stringify(comments.slice(0, 50)));
+            e.target.reset();
+            renderSubscriberComments();
+            showToast('Comment posted!');
+        });
+
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            backToTop.classList.toggle('hidden', window.scrollY < 500);
+        }, { passive: true });
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        function updateLocalDateTime() {
+            const now = new Date();
+            const dateElement = document.getElementById('local-date');
+            const timeElement = document.getElementById('local-time');
+            dateElement.textContent = now.toLocaleDateString(undefined, {
+                month: 'numeric',
+                day: 'numeric',
+                year: '2-digit'
+            });
+            timeElement.textContent = now.toLocaleTimeString(undefined, {
+                hour: 'numeric',
+                minute: '2-digit',
+                second: '2-digit'
+            });
+            dateElement.dateTime = now.toISOString();
+            timeElement.dateTime = now.toISOString();
+        }
+
+        /* =========================================================
+           INITIALIZE ON LOAD
+           ========================================================= */
+        window.onload = function () {
+            renderLeaderboard();
+            resizeCanvas();
+            renderFeedback();
+            renderSubscriberComments();
+            updateLocalDateTime();
+            window.setInterval(updateLocalDateTime, 1000);
+        };
+    </script>
+</body>
+</html>
+
